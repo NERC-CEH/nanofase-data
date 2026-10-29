@@ -4,6 +4,11 @@ Notable changes to `nfdata` will be documented here. We are using [semantic vers
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-10-29
+
+### Fixed
+* Calculating flow direction from a `dem` raster without `condition_dem` in the config no longer fails with an undefined temporary directory error.
+
 ## [0.3.0] - 2025-04-25
 
 ### Added
@@ -35,7 +40,8 @@ Notable changes to `nfdata` will be documented here. We are using [semantic vers
 * Initial version.
 
 
-[Unreleased]: https://github.com/nerc-ceh/nanofase-data/compare/0.3.0...HEAD
+[Unreleased]: https://github.com/nerc-ceh/nanofase-data/compare/0.3.1...HEAD
+[0.3.1]: https://github.com/nerc-ceh/nanofase-data/releases/tag/0.3.1
 [0.3.0]: https://github.com/nerc-ceh/nanofase-data/releases/tag/0.3.0
 [0.2.1]: https://github.com/nerc-ceh/nanofase-data/releases/tag/0.2.1
 [0.2.0]: https://github.com/nerc-ceh/nanofase-data/releases/tag/0.2.0
