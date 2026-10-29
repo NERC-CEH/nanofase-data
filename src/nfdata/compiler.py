@@ -229,6 +229,7 @@ class Compiler:
                                                    self.config['root_dir'])
             ).resolve()
             # If we have been asked to condition the DEM, do this first
+            temp_dir = None
             if 'condition_dem' in self.config:
                 dem_path_conditioned, temp_dir = routing.condition_dem(
                     dem_path,
