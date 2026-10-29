@@ -40,9 +40,9 @@ Notable changes to `nfdata` will be documented here. We are using [semantic vers
 * Initial version.
 
 
-[Unreleased]: https://github.com/nerc-ceh/nanofase-data/compare/0.3.1...HEAD
-[0.3.1]: https://github.com/nerc-ceh/nanofase-data/releases/tag/0.3.1
-[0.3.0]: https://github.com/nerc-ceh/nanofase-data/releases/tag/0.3.0
-[0.2.1]: https://github.com/nerc-ceh/nanofase-data/releases/tag/0.2.1
-[0.2.0]: https://github.com/nerc-ceh/nanofase-data/releases/tag/0.2.0
-[0.1.0]: https://github.com/nerc-ceh/nanofase-data/releases/tag/0.1.0
+[Unreleased]: https://github.com/nerc-ceh/nanofase-data/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/nerc-ceh/nanofase-data/releases/tag/v0.3.1
+[0.3.0]: https://github.com/nerc-ceh/nanofase-data/releases/tag/v0.3.0
+[0.2.1]: https://github.com/nerc-ceh/nanofase-data/releases/tag/v0.2.1
+[0.2.0]: https://github.com/nerc-ceh/nanofase-data/releases/tag/v0.2.0
+[0.1.0]: https://github.com/nerc-ceh/nanofase-data/releases/tag/v0.1.0
