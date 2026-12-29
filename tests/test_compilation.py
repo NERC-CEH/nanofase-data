@@ -6,11 +6,35 @@ import pytest
 import numpy as np
 from nfdata.compiler import Compiler
 from netCDF4 import Dataset
+from ruamel.yaml import YAML
 
 
 @pytest.fixture
 def example_config():
     return Path(__file__).parent.parent / 'config.create.example.yaml'
+
+
+@pytest.mark.parametrize('include_estuary', [False, True])
+def test_optional_estuary(example_config, tmp_path, include_estuary):
+    """Compile the example flow grid with and without an estuary raster."""
+    yaml = YAML(typ='safe')
+    example = yaml.load(example_config)
+    config = {key: example[key] for key in
+              ('root_dir', 'constants_file', 'time', 'flow_dir')}
+    if include_estuary:
+        config['is_estuary'] = example['is_estuary']
+    config['output'] = {
+        'nc_file': str(tmp_path / 'data.nc'),
+        'constants_file': str(tmp_path / 'constants.nml')
+    }
+    config_path = tmp_path / 'config.yaml'
+    yaml.dump(config, config_path)
+
+    compiler = Compiler('create', config_path)
+    compiler.create()
+    with compiler.nc as nc:
+        assert 'outflow' in nc.variables
+        assert ('is_estuary' in nc.variables) == include_estuary
 
 
 def test_compiling_example_data(example_config, tmpdir):
