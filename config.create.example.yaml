@@ -131,6 +131,7 @@ sediment_transport_c:
 land_use:
   type: raster
   path: <root_dir>land_use.tif
+# Omit this raster when running the model with `include_estuary = .false.`.
 is_estuary:                                           # Boolean raster indicating whether waterbodies within a cell are estuarine
   type: raster
   path: <root_dir>is_estuary.tif
