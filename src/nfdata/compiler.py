@@ -137,8 +137,9 @@ class Compiler:
         print('\t...parsing flow_dir')
         print('\t...creating NetCDF file')
         self.setup_netcdf_dataset()
-        self.parse_spatial_var('is_estuary', save=True)
-        self.vars_spatial.remove('is_estuary')              # Make sure we don't create is_estuary twice
+        if 'is_estuary' in self.vars_spatial:
+            self.parse_spatial_var('is_estuary', save=True)
+            self.vars_spatial.remove('is_estuary')
         print('\t...routing water bodies')
         self.routing()
         # Create the variables
